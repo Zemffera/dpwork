@@ -1,0 +1,108 @@
+:root {
+    --index: calc(1vw + 1vh);
+    --text: #e7e7e0;
+    --transition: transform .75s cubic-bezier(.075, .5, 0, 1);
+}
+
+@font-face {
+    font-family: raleway_f;
+    src: url(../fonts/raleway-regular.woff2);
+}
+@font-face {
+    font-family: raleway_f;
+    src: url(../fonts/raleway-black.woff2);
+    font-weight: 900;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-image: url('../img/house%20tkalia.png');
+    background-size: cover;
+    color: #e7e7e0;
+    font-family: raleway_f, sans-serif;
+    text-shadow: 0 0 15px #132025;
+}
+
+
+header {
+    background-color: #132025;
+    padding: 1rem 0;
+}
+
+.navigation {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.navigation li {
+    margin: 0 1rem;
+}
+
+.navigation a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 1.2rem;
+}
+
+.navigation a:hover {
+    text-decoration: underline;
+}
+
+section {
+    padding: 2rem;
+    text-align: center;
+}
+
+section:nth-of-type(even) {
+    background-color: #120;
+}
+
+
+.bookstore {
+    text-align: center;
+    padding: 20px;
+}
+
+.bookstore h1 {
+    font-size: 2em;
+    margin-top: -15px; /* Піднімає текст на 15 пікселів */
+    margin-bottom: 20px; /* Поточний відступ знизу */
+    width: auto;
+}
+
+
+.books {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.book {
+    width: 200px;
+    margin: 10px;
+    transition: transform 0.2s;
+}
+
+.book img {
+    width: 100%;
+    border: 2px solid white;
+    border-radius: 10px;
+}
+
+.book:hover {
+    transform: scale(1.1);
+}
+
+.text {
+    font-size: calc(var(--index) / 1.175);
+    margin-top: 20px; /* Відступ зверху */
+    width: 100%; /* Встановлює ширину на 100% від батьківського елемента */
+    max-width: 100%; /* Максимальна ширина */
+    margin: 0 auto; /* Центрує текст по горизонталі */
+    margin-bottom: 5px; /* Встановлює відступ знизу */
+    text-align: center;
+}
