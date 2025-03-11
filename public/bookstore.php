@@ -15,10 +15,10 @@
         <nav>
             <ul class="navigation">
                 <li><a id="characters-link" href="#characters">Персонажі</a></li>
-                <li><a id="contact-link" href="#contact">Крамниця</a></li>
+                <li><a id="contact-link" href="#shop">Крамниця</a></li>
                 <li><a onclick="location.href='index.php'" id="home-link" href="#home">Головна</a></li>
-                <li><a id="magic-link" href="#magic">Посібник</a></li>
-                <li><a id="about-link" href="#about">Про Авторів</a></li>
+                <li><a id="magic-link" href="#manual">Посібник</a></li>
+                <li><a id="about-link" href="#community">Спільнота</a></li>
             </ul>
         </nav>
     </header>

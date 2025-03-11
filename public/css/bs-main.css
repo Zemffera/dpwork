@@ -17,7 +17,7 @@
 body {
     margin: 0;
     padding: 0;
-    background-image: url('../img/house%20tkalia.png');
+    background-image: url('../img/nforest.jpeg');
     background-size: cover;
     color: #e7e7e0;
     font-family: raleway_f, sans-serif;
@@ -75,12 +75,6 @@ section:nth-of-type(even) {
 }
 
 
-.books {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-}
-
 .book {
     width: 200px;
     margin: 10px;
@@ -108,45 +102,55 @@ section:nth-of-type(even) {
 }
 
 .slider-container {
-            width: 100%;
-            max-width: 1200px;
-            margin: 50px auto;
-            overflow: hidden;
-        }
+    width: 100%;
+    max-width: 1200px;
+    margin: 50px auto;
+    overflow: hidden;
+}
 
-        .slider-track {
-            display: flex;
-            animation: scroll 20s linear infinite;
-        }
+.slider-track {
+    display: flex;
+    animation: scroll 20s linear infinite;
+}
 
-        .slide {
-            min-width: 300px;
-            margin: 0 10px;
-            width: 200px;
+.slide {
+    min-width: 300px;
+    margin: 0 10px;
+    width: 200px;
     margin: 10px;
     transition: transform 0.2s;
 }
         }
 
-        .slide img {
-            width: 100%;
-            height: 200px;
-            object-fit: cover;
-            border-radius: 8px;
-        }
+.slide img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
 
-        @keyframes scroll {
-            0% {
-                transform: translateX(0);
-            }
-            100% {
-                transform: translateX(-100%);
-            }
-        }
+.copy {
+    position: absolute;
+    bottom: calc(var(--index) * 2.5);
+    opacity: .45;
+    font-size: calc(var(--index) * .75);
+    letter-spacing: calc(var(--index) / 37.5);
+}
 
-        .slider-track:hover {
-            animation-play-state: paused;
-        }
+
+
+@keyframes scroll {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-100%);
+    }
+}
+
+.slider-track:hover {
+    animation-play-state: paused;
+}
 
 /* Для великих десктопних екранів (1200px і більше) */
 @media (min-width: 1200px) {
