@@ -12,9 +12,9 @@
 
     <link rel="stylesheet" href="css/main.css">
 
-    <script src="libs/gsap/gsap.min.js" defer></script>
-    <script src="libs/gsap/ScrollTrigger.min.js" defer></script>
-    <script src="libs/gsap/ScrollSmoother.min.js" defer></script>
+    <script src="js/gsap/gsap.min.js" defer></script>
+    <script src="js/gsap/ScrollTrigger.min.js" defer></script>
+    <script src="js/gsap/ScrollSmoother.min.js" defer></script>
 
     <script src="js/app.js" defer></script>
 
@@ -42,7 +42,7 @@
                     <p class="main-article__paragraph">Цикл романтичних фентезі романів "Двір шипів і троянд" розповідає про Фейру Арчерон, молоду мисливицю, яка випадково потрапляє у світ фейрі. Її життя змінюється назавжди, коли вона опиняється у Дворі Весни, де зустрічає загадкового і привабливого Темліна. Проте це лише початок її неймовірної подорожі.
                     На своєму шляху Фейра відкриває для себе Двір Ночі та його правителя, Різенда, який стає її справжнім соулмейтом. Різенд допомагає Фейрі знайти свою справжню силу, а також підтримує її в боротьбі проти темних сил, які загрожують їхньому світу. Разом вони долають     небезпеки, змови та відкривають для себе справжнє кохання.</p>
                 </div>
-                <button class="btn" href="bookstore.html">Детальніше</button>
+                <button class="btn" onclick="location.href='bookstore.php'">Детальніше</button>
                 <div class="copy">© WebDesign Master</div>
             </article>
 
