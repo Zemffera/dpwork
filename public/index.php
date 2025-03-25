@@ -46,6 +46,22 @@
                 <div class="copy">© WebDesign Master</div>
             </article>
 
+       <div class="prythian-map-container">
+  <h2>Карта Прифії</h2>
+  <div class="content-wrapper">
+    <div class="map-wrapper">
+        <img src="img/pryphiya.png" alt="Карта Прифії" usemap="#prythian-map">
+        <map name="prythian-map">
+            <area shape="rect" coords="50,50,100,100" alt="Регіон 1" data-region="region1">
+            <area shape="circle" coords="200,200,50" alt="Регіон 2" data-region="region2">
+        </map>
+    </div>
+</div>
+
+</div>
+
+
+
         </div>
     </div>
 

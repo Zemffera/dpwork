@@ -17,13 +17,12 @@
 body {
     margin: 0;
     padding: 0;
-    background-image: url('../img/nforest.jpeg');
+    background-image: url('../img/autumn_forest.jpg');
     background-size: cover;
     color: #e7e7e0;
     font-family: raleway_f, sans-serif;
     text-shadow: 0 0 15px #132025;
 }
-
 
 header {
     background-color: #132025;
@@ -61,7 +60,6 @@ section:nth-of-type(even) {
     background-color: #120;
 }
 
-
 .bookstore {
     text-align: center;
     padding: 20px;
@@ -69,11 +67,10 @@ section:nth-of-type(even) {
 
 .bookstore h1 {
     font-size: 2em;
-    margin-top: -15px; /* Піднімає текст на 15 пікселів */
-    margin-bottom: 20px; /* Поточний відступ знизу */
+    margin-top: -15px;
+    margin-bottom: 20px;
     width: auto;
 }
-
 
 .book {
     width: 200px;
@@ -93,14 +90,15 @@ section:nth-of-type(even) {
 
 .text {
     font-size: calc(var(--index) / 1.175);
-    margin-top: 20px; /* Відступ зверху */
-    width: 100%; /* Встановлює ширину на 100% від батьківського елемента */
-    max-width: 100%; /* Максимальна ширина */
-    margin: 0 auto; /* Центрує текст по горизонталі */
-    margin-bottom: 5px; /* Встановлює відступ знизу */
+    margin-top: 20px;
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto;
+    margin-bottom: 5px;
     text-align: center;
 }
 
+/*  код під карусель */
 .slider-container {
     width: 100%;
     max-width: 1200px;
@@ -108,254 +106,32 @@ section:nth-of-type(even) {
     overflow: hidden;
 }
 
-.slider-track {
+        .slider-track {
     display: flex;
-    animation: scroll 20s linear infinite;
+    width: calc(300px * 10); /* Ширина всіх слайдів разом */
+    animation: scroll 35s linear infinite;
 }
 
 .slide {
     min-width: 300px;
     margin: 0 10px;
-    width: 200px;
-    margin: 10px;
-    transition: transform 0.2s;
 }
-        }
 
 .slide img {
     width: 100%;
-    height: 200px;
     object-fit: cover;
     border-radius: 8px;
 }
 
-.copy {
-    position: absolute;
-    bottom: calc(var(--index) * 2.5);
-    opacity: .45;
-    font-size: calc(var(--index) * .75);
-    letter-spacing: calc(var(--index) / 37.5);
-}
-
-
-
-@keyframes scroll {
+        @keyframes scroll {
     0% {
         transform: translateX(0);
     }
     100% {
-        transform: translateX(-100%);
+        transform: translateX(-68%);
     }
 }
 
-.slider-track:hover {
-    animation-play-state: paused;
-}
-
-/* Для великих десктопних екранів (1200px і більше) */
-@media (min-width: 1200px) {
-    .slider-container {
-        max-width: 1200px;
-    }
-
-    .slide {
-        min-width: 300px;
-    }
-
-    .book {
-        width: 200px;
-    }
-
-    .text {
-        font-size: calc(var(--index) / 1.175);
-    }
-
-    .navigation a {
-        font-size: 1.2rem;
-    }
-}
-
-/* Для середніх екранів (планшети, 768px - 1199px) */
-@media (max-width: 1199px) {
-    .slider-container {
-        max-width: 90%;
-    }
-
-    .slide {
-        min-width: 250px;
-    }
-
-    .book {
-        width: 180px;
-    }
-
-    .text {
-        font-size: calc(var(--index) / 1);
-    }
-
-    .navigation a {
-        font-size: 1.1rem;
-    }
-}
-
-/* Для планшетів (768px - 991px) */
-@media (max-width: 991px) {
-    .slider-container {
-        max-width: 95%;
-    }
-
-    .slide {
-        min-width: 200px;
-    }
-
-    .book {
-        width: 160px;
-    }
-
-    .bookstore h1 {
-        font-size: 1.8em;
-    }
-
-    .text {
-        font-size: calc(var(--index) / 0.9);
-        padding: 0 15px;
-    }
-}
-
-/* Для мобільних пристроїв (576px - 767px) */
-@media (max-width: 767px) {
-    .slider-container {
-        margin: 30px auto;
-    }
-
-    .slide {
-        min-width: 150px;
-    }
-
-    .book {
-        width: 140px;
-    }
-
-    .navigation {
-        flex-wrap: wrap;
-    }
-
-    .navigation li {
-        margin: 0.5rem;
-    }
-
-    .navigation a {
-        font-size: 1rem;
-    }
-
-    .bookstore h1 {
-        font-size: 1.5em;
-        margin-top: -10px;
-    }
-
-    .text {
-        font-size: calc(var(--index) / 0.8);
-    }
-}
-
-/* Для малих мобільних пристроїв (менше 576px) */
-@media (max-width: 575px) {
-    .slider-container {
-        margin: 20px auto;
-    }
-
-    .slide {
-        min-width: 120px;
-    }
-
-    .book {
-        width: 120px;
-    }
-
-    .navigation {
-        flex-direction: column;
-        align-items: center;
-    }
-
-    .navigation li {
-        margin: 0.3rem;
-    }
-
-    .navigation a {
-        font-size: 0.9rem;
-    }
-
-    .bookstore h1 {
-        font-size: 1.3em;
-        margin-top: -5px;
-    }
-
-    .text {
-        font-size: calc(var(--index) / 0.7);
-        padding: 0 10px;
-    }
-
-    section {
-        padding: 1rem;
-    }
-}
-
-/* Для дуже малих екранів (менше 400px) */
-@media (max-width: 399px) {
-    .slide {
-        min-width: 100px;
-    }
-
-    .book {
-        width: 100px;
-    }
-
-    .bookstore h1 {
-        font-size: 1.2em;
-    }
-
-    .text {
-        font-size: calc(var(--index) / 0.6);
-    }
-
-    .navigation a {
-        font-size: 0.8rem;
-    }
-}
-
-/* Виправлення помилки в оригінальному коді - подвійна закриваюча дужка */
-.slide {
-    min-width: 300px;
-    margin: 0 10px;
-    width: 200px;
-    transition: transform 0.2s;
-}
-
-/* Оптимізація для різних орієнтацій екрану */
-@media (orientation: landscape) and (max-height: 500px) {
-    .slider-container {
-        margin: 20px auto;
-    }
-
-    .bookstore h1 {
-        margin-top: -5px;
-    }
-
-    section {
-        padding: 1rem;
-    }
-}
-
-/* Підтримка високої щільності пікселів (Retina displays) */
-@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
-    .book img {
-        border-width: 1px;
-    }
-}
-
-/* Підтримка темної теми */
-@media (prefers-color-scheme: dark) {
-    body {
-        text-shadow: 0 0 20px #132025;
-    }
-}
+        .slider-track:hover {
+            animation-play-state: paused;
+        }
