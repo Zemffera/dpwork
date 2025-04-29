@@ -1,13 +1,15 @@
 <!DOCTYPE html>
 <html lang="uk">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Крамниця - Путівник Прифії</title>
-  <link rel="website icon" type="png" href="img/logo.png">
-  <link rel="stylesheet" href="css/bs-main.css">
-  <script src="js/scripts.js" defer></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Крамниця - Путівник Прифії</title>
+    <link rel="website icon" type="png" href="img/logo.png">
+    <link rel="stylesheet" href="css/bs-main.css">
+    <script src="js/scripts.js" defer></script>
 </head>
+
 <body>
     <header>
         <nav>
@@ -21,74 +23,112 @@
         </nav>
     </header>
 
-   <main>
-    <section>
-      <div class="bookstore">
-        <h1>Книжкова крамниця</h1>
-        <div class="text">Якщо вас зацікавила ця фентезі історія, або ж вам бракує якоїсь частини для повного циклу, ви можете придбати книги ось тут!</div>
+    <main>
+        <section>
+            <div class="bookstore">
+                <h1>Книжкова крамниця</h1>
+                <div class="text">Якщо вас зацікавила ця фентезі історія, або ж вам бракує якоїсь частини для повного циклу, ви можете придбати книги ось тут!</div>
 
-        <div class="slider-container">
-            <div class="slider-track">
-                <!-- Set 1 -->
-                <div class="slide">
-                    <a href="https://www.yakaboo.ua/ua/dvir-holodu-i-zorjanogo-sjajva.html" target="_blank">
-                        <img class="book" src="img/books/book1.jpg" alt="Двір шипів і троянд">
-                    </a>
-                </div>
-                <div class="slide">
-                    <a href="https://www.yakaboo.ua/ua/dvir-moroku-i-gnivu.html" target="_blank">
-                        <img class="book" src="img/books/book2.jpg" alt="Двір мороку і гніву">
-                    </a>
-                </div>
-                <div class="slide">
-                    <a href="https://www.yakaboo.ua/ua/dvir-kril-i-ruin.html" target="_blank">
-                        <img class="book" src="img/books/book3.png" alt="Двір крил і руїн">
-                    </a>
-                </div>
-                <div class="slide">
-                    <a href="https://www.yakaboo.ua/ua/dvir-holodu-i-zorjanogo-sjajva.html" target="_blank">
-                        <img class="book" src="img/books/book4.png" alt="Двір холоду і зоряного сяйва">
-                    </a>
-                </div>
-                <div class="slide">
-                    <a href="https://www.yakaboo.ua/ua/dvir-sribnogo-polum-ja-dvir-shipiv-i-trojand-4.html" target="_blank">
-                        <img class="book" src="img/books/book5.jpg" alt="Двір срібного полум'я">
-                    </a>
-                </div>
-                <!-- Set 2 (duplicate for infinite scroll) -->
-                <div class="slide">
-                    <a href="https://www.yakaboo.ua/ua/dvir-holodu-i-zorjanogo-sjajva.html" target="_blank">
-                        <img class="book" src="img/books/book1.jpg" alt="Двір шипів і троянд">
-                    </a>
-                </div>
-                <div class="slide">
-                    <a href="https://www.yakaboo.ua/ua/dvir-moroku-i-gnivu.html" target="_blank">
-                        <img class="book" src="img/books/book2.jpg" alt="Двір мороку і гніву">
-                    </a>
-                </div>
-                <div class="slide">
-                    <a href="https://www.yakaboo.ua/ua/dvir-kril-i-ruin.html" target="_blank">
-                        <img class="book" src="img/books/book3.png" alt="Двір крил і руїн">
-                    </a>
-                </div>
-                <div class="slide">
-                    <a href="https://www.yakaboo.ua/ua/dvir-holodu-i-zorjanogo-sjajva.html" target="_blank">
-                        <img class="book" src="img/books/book4.png" alt="Двір холоду і зоряного сяйва">
-                    </a>
-                </div>
-                <div class="slide">
-                    <a href="https://www.yakaboo.ua/ua/dvir-sribnogo-polum-ja-dvir-shipiv-i-trojand-4.html" target="_blank">
-                        <img class="book" src="img/books/book5.jpg" alt="Двір срібного полум'я">
-                    </a>
+                <div class="slider-container">
+                    <div class="slider-track">
+                        <!-- Set 1 -->
+                        <div class="slide">
+                            <a href="https://www.yakaboo.ua/ua/dvir-moroku-i-gnivu.html" target="_blank">
+                                <img class="book" src="img/books/book1.jpg" alt="Двір шипів і троянд">
+                            <div class="overlay">
+                                <span class="buy-text">Придбати</span>
+                            </div>
+                            </a>
+                        </div>
+                        <div class="slide">
+                            <a href="https://www.yakaboo.ua/ua/dvir-moroku-i-gnivu.html" target="_blank">
+                                <img class="book" src="img/books/book2.jpg" alt="Двір мороку і гніву">
+                            <div class="overlay">
+                                <span class="buy-text">Придбати</span>
+                            </div>
+                            </a>
+                        </div>
+                        <div class="slide">
+                            <a href="https://www.yakaboo.ua/ua/dvir-kril-i-ruin.html" target="_blank">
+                                <img class="book" src="img/books/book3.png" alt="Двір крил і руїн">
+                            <div class="overlay">
+                                <span class="buy-text">Придбати</span>
+                            </div>
+                            </a>
+                        </div>
+                        <div class="slide">
+                            <a href="https://www.yakaboo.ua/ua/dvir-holodu-i-zorjanogo-sjajva.html" target="_blank">
+                                <img class="book" src="img/books/book4.png" alt="Двір холоду і зоряного сяйва">
+                            <div class="overlay">
+                                <span class="buy-text">Придбати</span>
+                            </div>
+                            </a>
+                        </div>
+                        <div class="slide">
+                            <a href="https://www.yakaboo.ua/ua/dvir-sribnogo-polum-ja-dvir-shipiv-i-trojand-4.html" target="_blank">
+                                <img class="book" src="img/books/book5.jpg" alt="Двір срібного полум'я">
+                            <div class="overlay">
+                                <span class="buy-text">Придбати</span>
+                            </div>
+                            </a>
+                        </div>
+                        <!-- Set 2 (duplicate for infinite scroll) -->
+                        <div class="slide">
+                            <a href="https://www.yakaboo.ua/ua/dvir-holodu-i-zorjanogo-sjajva.html" target="_blank">
+                                <img class="book" src="img/books/book1.jpg" alt="Двір шипів і троянд">
+                            <div class="overlay">
+                                <span class="buy-text">Придбати</span>
+                            </div>
+                            </a>
+                        </div>
+                        <div class="slide">
+                            <a href="https://www.yakaboo.ua/ua/dvir-moroku-i-gnivu.html" target="_blank">
+                                <img class="book" src="img/books/book2.jpg" alt="Двір мороку і гніву">
+                            <div class="overlay">
+                                <span class="buy-text">Придбати</span>
+                            </div>
+                            </a>
+                        </div>
+                        <div class="slide">
+                            <a href="https://www.yakaboo.ua/ua/dvir-kril-i-ruin.html" target="_blank">
+                                <img class="book" src="img/books/book3.png" alt="Двір крил і руїн">
+                            <div class="overlay">
+                                <span class="buy-text">Придбати</span>
+                            </div>
+                            </a>
+                        </div>
+                        <div class="slide">
+                            <a href="https://www.yakaboo.ua/ua/dvir-holodu-i-zorjanogo-sjajva.html" target="_blank">
+                                <img class="book" src="img/books/book4.png" alt="Двір холоду і зоряного сяйва">
+                            <div class="overlay">
+                                <span class="buy-text">Придбати</span>
+                            </div>
+                            </a>
+                        </div>
+                        <div class="slide">
+                            <a href="https://www.yakaboo.ua/ua/dvir-sribnogo-polum-ja-dvir-shipiv-i-trojand-4.html" target="_blank">
+                                <img class="book" src="img/books/book5.jpg" alt="Двір срібного полум'я">
+                            <div class="overlay">
+                                <span class="buy-text">Придбати</span>
+                            </div>
+                            </a>
+                        </div>
+                    </div>
                 </div>
             </div>
-        </div>
-      </div>
-    </section>
-  </main>
+        </section>
+        <section class="author">
+            <div class="author-description">
+                <h2>Про автора</h2>
+                <p>Сара Джанет Маас - американська письменниця, відома своїми романами в жанрі фентезі. Вона є автором бестселерів "Двір шипів і троянд" та "Трон зі скла". Її книги перекладені на безліч мов і здобули визнання читачів по всьому світу.</p>
+            </div>
+            <img src="img/author-remove.png" alt="Author's Portrait" class="author-portrait">
+        </section>
+    </main>
 
-  <footer>
-    <p>&copy; 2025 Фентезійний Світ. Всі права захищені.</p>
-  </footer>
+    <footer>
+        <p>&copy; 2025 Фентезійний Світ. Всі права захищені.</p>
+    </footer>
 </body>
+
 </html>

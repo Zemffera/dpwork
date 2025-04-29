@@ -17,7 +17,7 @@
 body {
     margin: 0;
     padding: 0;
-    background-image: url('../img/autumn_forest.jpg');
+    background-color: #17292f;
     background-size: cover;
     color: #e7e7e0;
     font-family: raleway_f, sans-serif;
@@ -72,10 +72,16 @@ section:nth-of-type(even) {
     width: auto;
 }
 
+/* робимо анімацію на книжки щоб вони були, і ще розгортались */
 .book {
     width: 200px;
     margin: 10px;
     transition: transform 0.2s;
+    transform-origin: left;  /* Зміна точки трансформації */
+    transform: preserve-3d;
+    perspective: 2000px;
+    position: relative;
+    z-index: 2;
 }
 
 .book img {
@@ -85,7 +91,11 @@ section:nth-of-type(even) {
 }
 
 .book:hover {
-    transform: scale(1.1);
+    transition: all 0.5s;
+    transform: rotatey(-80deg);
+    /* Додаткові ефекти для кращої візуалізації */
+    box-shadow: -10px 5px 15px rgba(0, 0, 0, 0.3);
+    cursor: pointer;
 }
 
 .text {
@@ -97,7 +107,6 @@ section:nth-of-type(even) {
     margin-bottom: 5px;
     text-align: center;
 }
-
 /*  код під карусель */
 .slider-container {
     width: 100%;
@@ -106,15 +115,18 @@ section:nth-of-type(even) {
     overflow: hidden;
 }
 
-        .slider-track {
+.slider-track {
     display: flex;
     width: calc(300px * 10); /* Ширина всіх слайдів разом */
     animation: scroll 35s linear infinite;
 }
 
 .slide {
+    position: relative; /* Обов'язково для позиціонування оверлею */
     min-width: 300px;
     margin: 0 10px;
+    overflow: hidden; /* Приховує все, що виходить за межі слайду */
+    border-radius: 10px; /* Вирівнюємо рамки з фото */
 }
 
 .slide img {
@@ -132,6 +144,77 @@ section:nth-of-type(even) {
     }
 }
 
-        .slider-track:hover {
-            animation-play-state: paused;
-        }
+.slider-track:hover {
+    animation-play-state: paused;
+}
+
+/* код з листком в книжці */
+.overlay {
+    position: absolute;
+    margin-left: 10px;
+    margin-top: 10px;
+    top: 0;
+    left: 0;
+    width: 90%;
+    height: 95%;
+    background-color: #f5f3e7;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px; /* Вирівнюємо кути з картинкою */
+    z-index: 1; /* Оверлей під зображенням */
+    box-sizing: border-box; /* Гарантуємо врахування рамок */
+}
+
+.slide .overlay .buy-text {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #333; /* Колір тексту */
+    text-transform: uppercase;
+    text-decoration: none;
+    text-align: center;
+    z-index: 2; /* Текст поверх підложки */
+}
+
+
+/* секція про авторку */
+.author {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 20px;
+        background-color: #f9f9f9;
+        border-radius: 10px;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        margin-top: 20px;
+    }
+
+    .author-portrait {
+        width: 225px; /* 150px * 1.5 */
+        height: auto;
+        position: relative;
+    }
+
+    .author-portrait::after {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        height: 25%;
+        background: linear-gradient(to bottom, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 1) 100%);
+    }
+
+    .author-description {
+        max-width: 600px;
+        text-align: left;
+    }
+
+    .author-description h2 {
+        margin-bottom: 10px;
+        font-size: 1.5em;
+    }
+
+    .author-description p {
+        line-height: 1.6;
+    }
