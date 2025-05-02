@@ -117,13 +117,13 @@
                 </div>
             </div>
         </section>
-        <section class="author">
-            <div class="author-description">
-                <h2>Про автора</h2>
-                <p>Сара Джанет Маас - американська письменниця, відома своїми романами в жанрі фентезі. Вона є автором бестселерів "Двір шипів і троянд" та "Трон зі скла". Її книги перекладені на безліч мов і здобули визнання читачів по всьому світу.</p>
-            </div>
-            <img src="img/author-remove.png" alt="Author's Portrait" class="author-portrait">
-        </section>
+        <div class="author">
+    <div class="author-description">
+        <h2>Про автора</h2>
+        <p>Сара Джанет Маас - американська письменниця, відома своїми романами в жанрі фентезі. Вона є автором бестселерів "Двір шипів і троянд" та "Трон зі скла". Її книги перекладені на безліч мов і здобули визнання читачів по всьому світу.</p>
+    </div>
+    <img src="img/author-remove.png" alt="Author's Portrait" class="author-portrait">
+</div>
     </main>
 
     <footer>

@@ -179,21 +179,20 @@ section:nth-of-type(even) {
 
 /* секція про авторку */
 .author {
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        padding: 20px;
-        background-color: #f9f9f9;
-        border-radius: 10px;
-        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
-        margin-top: 20px;
-    }
+    display: flex;
+    align-items: center;
+    justify-content: space-between; /* Вирівнюємо текст і зображення */
+    padding: 20px;
+    background: inherit; /* Використовуємо фон, успадкований з body */
+    border-radius: 10px;
+    gap: 20px; /* Проміжок між текстом і зображенням */
+}
 
-    .author-portrait {
-        width: 225px; /* 150px * 1.5 */
-        height: auto;
-        position: relative;
-    }
+.author-portrait {
+    width: 500px; /* Встановлюємо ширину для фото */
+    height: auto; /* Зберігаємо пропорції */
+    border-radius: 10px; /* Робимо кути зображення закругленими */
+}
 
     .author-portrait::after {
         content: "";
@@ -205,16 +204,24 @@ section:nth-of-type(even) {
         background: linear-gradient(to bottom, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 1) 100%);
     }
 
-    .author-description {
-        max-width: 600px;
-        text-align: left;
-    }
+.author-description {
+    max-width: 50%; /* Обмежуємо ширину тексту */
+    text-align: left;
+    font-size: 1.2rem;
+    line-height: 1.8;
+    margin-left: 35px;
+}
+.author-description h2 {
+    margin-bottom: 15px;
+    font-size: 2.5em; /* Збільшений розмір заголовка */
+}
 
-    .author-description h2 {
-        margin-bottom: 10px;
-        font-size: 1.5em;
-    }
+.author-description p {
+    margin: 0;
+    line-height: 1.6; /* Зручний міжрядковий інтервал */
+}
 
-    .author-description p {
-        line-height: 1.6;
-    }
+footer p {
+    text-align: center;
+    margin-top: 30px;
+}
