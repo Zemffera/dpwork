@@ -36,27 +36,35 @@
                             <a href="https://www.yakaboo.ua/ua/dvir-moroku-i-gnivu.html" target="_blank">
                                 <img class="book" src="img/books/book1.jpg" alt="Двір шипів і троянд">
                             <div class="overlay">
-                                <span class="buy-text">Придбати</span>
+                                <button class="button">
+                                Придбати
+                                <div class="button__horizontal"></div>
+                                <div class="button__vertical"></div>
+                                </button>
                             </div>
                             </a>
                         </div>
                         <div class="slide">
-    <a href="https://www.yakaboo.ua/ua/dvir-moroku-i-gnivu.html" target="_blank">
-        <img class="book" src="img/books/book2.jpg" alt="Двір мороку і гніву">
-        <div class="overlay">
-            <button class="button">
-                Придбати
-                <div class="button__horizontal"></div>
-                <div class="button__vertical"></div>
-            </button>
-        </div>
-    </a>
-</div>
+                            <a href="https://www.yakaboo.ua/ua/dvir-moroku-i-gnivu.html" target="_blank">
+                                <img class="book" src="img/books/book2.jpg" alt="Двір мороку і гніву">
+                            <div class="overlay">
+                                <button class="button">
+                                Придбати
+                                <div class="button__horizontal"></div>
+                                <div class="button__vertical"></div>
+                                </button>
+                            </div>
+                            </a>
+                        </div>
                         <div class="slide">
                             <a href="https://www.yakaboo.ua/ua/dvir-kril-i-ruin.html" target="_blank">
                                 <img class="book" src="img/books/book3.png" alt="Двір крил і руїн">
                             <div class="overlay">
-                                <span class="buy-text">Придбати</span>
+                                <button class="button">
+                                Придбати
+                                <div class="button__horizontal"></div>
+                                <div class="button__vertical"></div>
+                                </button>
                             </div>
                             </a>
                         </div>
@@ -64,7 +72,11 @@
                             <a href="https://www.yakaboo.ua/ua/dvir-holodu-i-zorjanogo-sjajva.html" target="_blank">
                                 <img class="book" src="img/books/book4.png" alt="Двір холоду і зоряного сяйва">
                             <div class="overlay">
-                                <span class="buy-text">Придбати</span>
+                                <button class="button">
+                                Придбати
+                                <div class="button__horizontal"></div>
+                                <div class="button__vertical"></div>
+                                </button>
                             </div>
                             </a>
                         </div>
@@ -72,7 +84,11 @@
                             <a href="https://www.yakaboo.ua/ua/dvir-sribnogo-polum-ja-dvir-shipiv-i-trojand-4.html" target="_blank">
                                 <img class="book" src="img/books/book5.jpg" alt="Двір срібного полум'я">
                             <div class="overlay">
-                                <span class="buy-text">Придбати</span>
+                                <button class="button">
+                                Придбати
+                                <div class="button__horizontal"></div>
+                                <div class="button__vertical"></div>
+                                </button>
                             </div>
                             </a>
                         </div>
@@ -81,7 +97,11 @@
                             <a href="https://www.yakaboo.ua/ua/dvir-holodu-i-zorjanogo-sjajva.html" target="_blank">
                                 <img class="book" src="img/books/book1.jpg" alt="Двір шипів і троянд">
                             <div class="overlay">
-                                <span class="buy-text">Придбати</span>
+                                <button class="button">
+                                Придбати
+                                <div class="button__horizontal"></div>
+                                <div class="button__vertical"></div>
+                                </button>
                             </div>
                             </a>
                         </div>
@@ -89,7 +109,11 @@
                             <a href="https://www.yakaboo.ua/ua/dvir-moroku-i-gnivu.html" target="_blank">
                                 <img class="book" src="img/books/book2.jpg" alt="Двір мороку і гніву">
                             <div class="overlay">
-                                <span class="buy-text">Придбати</span>
+                                <button class="button">
+                                Придбати
+                                <div class="button__horizontal"></div>
+                                <div class="button__vertical"></div>
+                                </button>
                             </div>
                             </a>
                         </div>
@@ -97,7 +121,11 @@
                             <a href="https://www.yakaboo.ua/ua/dvir-kril-i-ruin.html" target="_blank">
                                 <img class="book" src="img/books/book3.png" alt="Двір крил і руїн">
                             <div class="overlay">
-                                <span class="buy-text">Придбати</span>
+                                <button class="button">
+                                Придбати
+                                <div class="button__horizontal"></div>
+                                <div class="button__vertical"></div>
+                                </button>
                             </div>
                             </a>
                         </div>
@@ -105,7 +133,11 @@
                             <a href="https://www.yakaboo.ua/ua/dvir-holodu-i-zorjanogo-sjajva.html" target="_blank">
                                 <img class="book" src="img/books/book4.png" alt="Двір холоду і зоряного сяйва">
                             <div class="overlay">
-                                <span class="buy-text">Придбати</span>
+                                <button class="button">
+                                Придбати
+                                <div class="button__horizontal"></div>
+                                <div class="button__vertical"></div>
+                                </button>
                             </div>
                             </a>
                         </div>
@@ -113,7 +145,11 @@
                             <a href="https://www.yakaboo.ua/ua/dvir-sribnogo-polum-ja-dvir-shipiv-i-trojand-4.html" target="_blank">
                                 <img class="book" src="img/books/book5.jpg" alt="Двір срібного полум'я">
                             <div class="overlay">
-                                <span class="buy-text">Придбати</span>
+                                <button class="button">
+                                Придбати
+                                <div class="button__horizontal"></div>
+                                <div class="button__vertical"></div>
+                                </button>
                             </div>
                             </a>
                         </div>
