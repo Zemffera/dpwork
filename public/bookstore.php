@@ -41,13 +41,17 @@
                             </a>
                         </div>
                         <div class="slide">
-                            <a href="https://www.yakaboo.ua/ua/dvir-moroku-i-gnivu.html" target="_blank">
-                                <img class="book" src="img/books/book2.jpg" alt="Двір мороку і гніву">
-                            <div class="overlay">
-                                <span class="buy-text">Придбати</span>
-                            </div>
-                            </a>
-                        </div>
+    <a href="https://www.yakaboo.ua/ua/dvir-moroku-i-gnivu.html" target="_blank">
+        <img class="book" src="img/books/book2.jpg" alt="Двір мороку і гніву">
+        <div class="overlay">
+            <button class="button">
+                Придбати
+                <div class="button__horizontal"></div>
+                <div class="button__vertical"></div>
+            </button>
+        </div>
+    </a>
+</div>
                         <div class="slide">
                             <a href="https://www.yakaboo.ua/ua/dvir-kril-i-ruin.html" target="_blank">
                                 <img class="book" src="img/books/book3.png" alt="Двір крил і руїн">
