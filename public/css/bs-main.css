@@ -17,50 +17,106 @@
 body {
     margin: 0;
     padding: 0;
-    background-color: #17292f;
-    background-size: cover;
-    color: #e7e7e0;
-    font-family: raleway_f, sans-serif;
+    background-size:contain;
+    color: #fff;
+
     text-shadow: 0 0 15px #132025;
+    font-family: raleway_f, sans-serif;
 }
 
 header {
-    background-color: #132025;
     padding: 1rem 0;
+}
+
+section {
+    text-align: center;
+}
+
+section:nth-of-type(even) {
+    background-color: #132025;
+}
+
+/* навігація та секція з заголовком "книжна крамниця"*/
+.transparent-nav {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    z-index: 10; /* Ensures it stays above the hero image */
 }
 
 .navigation {
     display: flex;
     justify-content: center;
-    list-style: none;
+    padding: 10px 0;
     margin: 0;
-    padding: 0;
+    list-style: none;
 }
 
 .navigation li {
-    margin: 0 1rem;
+    margin: 0 15px;
 }
 
-.navigation a {
-    color: #fff;
+.navigation li a {
     text-decoration: none;
-    font-size: 1.2rem;
+    color: white;
+    font-size: 16px;
+    padding: 5px 10px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
 }
 
-.navigation a:hover {
-    text-decoration: underline;
+/* Hero Image Section */
+.hero-image {
+    position: relative;
+    text-align: center;
+    color: white;
+    overflow: hidden; /* Градієнт не виходить за межі */
 }
 
-section {
-    padding: 2rem;
+.hero-image .image {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.hero-image .gradient-overlay {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 200px; /* Висота градієнта */
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 1) 100%);
+    z-index: 2; /* Розташовуємо поверх фото */
+}
+
+.hero-image .overlay-text {
+    position: absolute;
+    top: 40%; /* Опустити текст ближче до центру */
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 3.5rem; /* Розмір тексту */
+    font-weight: bold;
+    text-transform: uppercase;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.9); /* Тінь для тексту */
+    z-index: 3; /* Поверх градієнта */
+}
+
+.layers__title {
+    font-size: 3.5rem; /* Зробити розмір тексту більш універсальним */
+    letter-spacing: 0.1em; /* Легке розтягнення літер */
+    transform: translateY(0); /* Забрано зайве зміщення */
+}
+/**/
+
+.bookstore .text {
+    margin-top: 150px; /* Збільшена відстань зверху */
+    margin-bottom: 220px; /* Збільшена відстань знизу */
+    font-size: calc(var(--index) / 1.175);
+    color: white;
     text-align: center;
 }
 
-section:nth-of-type(even) {
-    background-color: #120;
-}
-
 .bookstore {
+    background: #000;
     text-align: center;
     padding: 20px;
 }
@@ -70,6 +126,7 @@ section:nth-of-type(even) {
     margin-top: -15px;
     margin-bottom: 20px;
     width: auto;
+    color: white;
 }
 
 /* робимо анімацію на книжки щоб вони були, і ще розгортались */
@@ -98,15 +155,41 @@ section:nth-of-type(even) {
     cursor: pointer;
 }
 
-.text {
-    font-size: calc(var(--index) / 1.175);
-    margin-top: 20px;
-    width: 100%;
-    max-width: 100%;
-    margin: 0 auto;
-    margin-bottom: 5px;
-    text-align: center;
+.text-container {
+    text-align: center; /* Центрування тексту */
+    margin-top: 40px; /* Відстань від верхнього елемента (наприклад, каруселі) */
+    padding: 20px; /* Відступи для кращої читабельності */
+    background: rgba(0, 0, 0, 0.6); /* Напівпрозорий чорний фон */
+    border-radius: 10px; /* Закруглені кути */
+    color: white; /* Білий текст */
+    max-width: 800px; /* Максимальна ширина блоку */
+    margin-left: auto; /* Вирівнювання по центру */
+    margin-right: auto; /* Вирівнювання по центру */
 }
+
+.text {
+    font-size: 1.2rem; /* Розмір тексту */
+    line-height: 1.8; /* Інтерліньяж для читабельності */
+}
+/* код для ліній над і під каруселлю */
+.beauty-line {
+    width: 80%; /* Зменшено ширину до 80% для більш гармонійного вигляду */
+    height: auto; /* Зберегти пропорції зображення */
+    display: block; /* Забезпечити коректне відображення як блочного елемента */
+    margin: 10px auto; /* Розташувати по центру з відступами зверху і знизу */
+}
+
+/* Верхня лінія */
+.beauty-line.top-line {
+    margin-bottom: 20px; /* Відстань між лінією та текстом */
+}
+
+/* Нижня лінія */
+.beauty-line.bottom-line {
+    margin-top: 20px; /* Відстань між лінією та слайдером */
+}
+/**/
+
 /*  код під карусель */
 .slider-container {
     width: 100%;
@@ -252,51 +335,70 @@ section:nth-of-type(even) {
     transform: scaleY(0);
 }
 
-/* секція про авторку */
+/* Author Section */
 .author {
+    background: #000; /* Чорний фон */
+    color: white;
     display: flex;
     align-items: center;
-    justify-content: space-between; /* Вирівнюємо текст і зображення */
-    padding: 20px;
-    background: inherit; /* Використовуємо фон, успадкований з body */
-    border-radius: 10px;
-    gap: 20px; /* Проміжок між текстом і зображенням */
+    justify-content: space-between;
+    padding: 70px 30px; /* Збільшено розмір секції */
+    gap: 20px;
 }
-
-.author-portrait {
-    width: 500px; /* Встановлюємо ширину для фото */
-    height: auto; /* Зберігаємо пропорції */
-    border-radius: 10px; /* Робимо кути зображення закругленими */
-}
-
-    .author-portrait::after {
-        content: "";
-        position: absolute;
-        bottom: 0;
-        left: 0;
-        width: 100%;
-        height: 25%;
-        background: linear-gradient(to bottom, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 1) 100%);
-    }
 
 .author-description {
-    max-width: 50%; /* Обмежуємо ширину тексту */
+    max-width: 50%; /* Обмеження ширини тексту */
     text-align: left;
     font-size: 1.2rem;
     line-height: 1.8;
-    margin-left: 35px;
+    padding-left: 40px; /* Відступ тексту від лівого краю */
 }
+
 .author-description h2 {
+    font-size: 2.5em;
     margin-bottom: 15px;
-    font-size: 2.5em; /* Збільшений розмір заголовка */
 }
 
 .author-description p {
     margin: 0;
-    line-height: 1.6; /* Зручний міжрядковий інтервал */
 }
 
-footer p {
+.author-image-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    position: relative;
+}
+
+.author-portrait {
+    width: 450px; /* Розмір портрета */
+    border-radius: 10px;
+    position: relative; /* Для точного позиціонування елементів */
+    z-index: 2; /* Задати пріоритет відображення */
+}
+
+.line-wrapper {
+    position: absolute;
+    width: 470px; /* Трохи ширше за портрет */
+    bottom: -11px; /* Опускаємо лінію на 2 пікселі нижче */
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.decorative-line {
+    width: 100%; /* Лінія розтягується по ширині wrapper */
+    height: auto; /* Зберегти пропорції */
+}
+
+/* Footer */
+footer {
+    background: #000; /* Чорний фон */
+    color: white;
     text-align: center;
-    margin-top: 30px;
+    padding: 20px 0; /* Відстань зверху і знизу */
+    font-size: 1.2rem;}
+
+footer p {
+    margin: 0;
 }

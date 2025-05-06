@@ -11,23 +11,35 @@
 </head>
 
 <body>
-    <header>
+    <header class="transparent-nav">
         <nav>
             <ul class="navigation">
-                <li><a onclick="location.href='characters.php'" id="characters-link" href="#characters">Персонажі</a></li>
-                <li><a id="contact-link" href="#shop">Крамниця</a></li>
-                <li><a onclick="location.href='index.php'" id="home-link" href="#home">Головна</a></li>
-                <li><a id="magic-link" href="#manual">Посібник</a></li>
-                <li><a id="about-link" href="#community">Спільнота</a></li>
+                <li><a href="#characters">Персонажі</a></li>
+                <li><a href="#shop">Крамниця</a></li>
+                <li><a href="#home" onclick="location.href='index.php'">Головна</a></li>
+                <li><a href="#manual">Посібник</a></li>
+                <li><a href="#community">Спільнота</a></li>
             </ul>
         </nav>
     </header>
 
-    <main>
+    <section class="hero-image">
+        <div class="gradient-overlay"></div>
+        <img src="img/biblioteka.jpg" alt="Bookshop" class="image">
+        <div class="overlay-text">
+            <h1 class="layers__title">Книжкова крамниця</h1>
+        </div>
+    </section>
+
         <section>
             <div class="bookstore">
-                <h1>Книжкова крамниця</h1>
-                <div class="text">Якщо вас зацікавила ця фентезі історія, або ж вам бракує якоїсь частини для повного циклу, ви можете придбати книги ось тут!</div>
+                <div class="text-container">
+                    <div class="text">
+                    Якщо вас зацікавила ця фентезі історія, або ж вам бракує якоїсь частини для повного циклу, ви можете придбати книги ось тут!
+                    </div>
+                </div>
+
+                <img src="img/details/beauty-line.png" alt="Beauty Line" class="beauty-line top-line">
 
                 <div class="slider-container">
                     <div class="slider-track">
@@ -155,20 +167,27 @@
                         </div>
                     </div>
                 </div>
+
+                <img src="img/details/beauty-line2.png" alt="Beauty Line" class="beauty-line bottom-line">
+
             </div>
         </section>
-        <div class="author">
+<section class="author">
     <div class="author-description">
         <h2>Про автора</h2>
         <p>Сара Джанет Маас - американська письменниця, відома своїми романами в жанрі фентезі. Вона є автором бестселерів "Двір шипів і троянд" та "Трон зі скла". Її книги перекладені на безліч мов і здобули визнання читачів по всьому світу.</p>
     </div>
-    <img src="img/author-remove.png" alt="Author's Portrait" class="author-portrait">
-</div>
-    </main>
+    <div class="author-image-container">
+        <img src="img/author-remove.png" alt="Author's Portrait" class="author-portrait">
+        <div class="line-wrapper">
+            <img src="img/details/line.png" alt="Decorative Line" class="decorative-line">
+        </div>
+    </div>
+</section>
 
-    <footer>
-        <p>&copy; 2025 Фентезійний Світ. Всі права захищені.</p>
-    </footer>
+<footer>
+    <p>&copy; 2025 Фентезійний Світ. Всі права захищені.</p>
+</footer>
 </body>
 
 </html>
