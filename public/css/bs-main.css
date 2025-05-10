@@ -18,8 +18,6 @@ body {
     margin: 0;
     padding: 0;
     background-size:contain;
-    color: #fff;
-
     text-shadow: 0 0 15px #132025;
     font-family: raleway_f, sans-serif;
 }
@@ -108,8 +106,6 @@ section:nth-of-type(even) {
 /**/
 
 .bookstore .text {
-    margin-top: 150px; /* Збільшена відстань зверху */
-    margin-bottom: 220px; /* Збільшена відстань знизу */
     font-size: calc(var(--index) / 1.175);
     color: white;
     text-align: center;
@@ -151,26 +147,51 @@ section:nth-of-type(even) {
     transition: all 0.5s;
     transform: rotatey(-80deg);
     /* Додаткові ефекти для кращої візуалізації */
-    box-shadow: -10px 5px 15px rgba(0, 0, 0, 0.3);
+    box-shadow: -10px 5px 15px rgba(0, 0, 0, 0.8);
     cursor: pointer;
 }
 
 .text-container {
+    position: relative; /* Для позиціонування внутрішніх елементів */
     text-align: center; /* Центрування тексту */
-    margin-top: 40px; /* Відстань від верхнього елемента (наприклад, каруселі) */
-    padding: 20px; /* Відступи для кращої читабельності */
-    background: rgba(0, 0, 0, 0.6); /* Напівпрозорий чорний фон */
-    border-radius: 10px; /* Закруглені кути */
-    color: white; /* Білий текст */
-    max-width: 800px; /* Максимальна ширина блоку */
-    margin-left: auto; /* Вирівнювання по центру */
-    margin-right: auto; /* Вирівнювання по центру */
+    margin-top: 40px; /* Відстань від верхнього елемента */
+    padding: 20px; /* Відступи для тексту */
+    max-width: 1200px; /* Максимальна ширина блоку */
+    margin-left: auto; /* Центрування контейнера */
+    margin-right: auto;
+    z-index: 2; /* Пріоритет тексту */
+    overflow: hidden; /* Приховує вихід зображення за межі */
+}
+
+.full-width-image {
+    width: 100%;
+    height: auto; /* Зберігає пропорції */
+}
+
+.vignette-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(ellipse at center, rgba(0, 0, 0, 0) 40%, rgba(0, 0, 0, 0.9) 90%);
+    pointer-events: none; /* Віньєтка не блокує взаємодію з елементами */
+    z-index: 2; /* Забезпечує накладання віньєтки поверх зображення */
 }
 
 .text {
-    font-size: 1.2rem; /* Розмір тексту */
+    position: absolute; /* Абсолютне позиціонування для накладання на зображення */
+    top: 50%; /* Вирівнювання по вертикалі */
+    left: 50%; /* Вирівнювання по горизонталі */
+    transform: translate(-50%, -50%); /* Центрування тексту */
+    font-size: 1.5rem; /* Збільшений розмір тексту */
     line-height: 1.8; /* Інтерліньяж для читабельності */
+    text-align: center; /* Центрування тексту */
+    z-index: 3; /* Текст поверх всього */
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7); /* Легка тінь для кращої видимості */
+    max-width: 100%; /* Обмеження ширини тексту для гарного вигляду */
 }
+
 /* код для ліній над і під каруселлю */
 .beauty-line {
     width: 80%; /* Зменшено ширину до 80% для більш гармонійного вигляду */
@@ -216,8 +237,21 @@ section:nth-of-type(even) {
     width: 100%;
     object-fit: cover;
     border-radius: 8px;
+    transform-origin: left; /* Точка розгортання */
+    transform: scaleX(1); /* Початковий стан: зображення у спокої */
+    transition: transform 1s ease-in-out; /* Плавний перехід між станами */
 }
 
+/* Розгортання при наведенні */
+.slide:hover img {
+    transform: scaleX(0); /* Зображення "згортається" */
+    transition: transform 1.2s ease-out; /* Плавне закриття */
+}
+
+/* Повернення до спокійного стану */
+.slide img {
+    transition: transform 1s ease-in; /* Повернення до спокою повільно */
+}
         @keyframes scroll {
     0% {
         transform: translateX(0);
@@ -334,7 +368,9 @@ section:nth-of-type(even) {
 .button:hover .button__vertical {
     transform: scaleY(0);
 }
+/* жду шо придумає аі*/
 
+/**/
 /* Author Section */
 .author {
     background: #000; /* Чорний фон */

@@ -34,6 +34,8 @@
         <section>
             <div class="bookstore">
                 <div class="text-container">
+                    <img src="img/mountain.jpg" alt="Mountains" class="full-width-image">
+                    <div class="vignette-overlay"></div>
                     <div class="text">
                     Якщо вас зацікавила ця фентезі історія, або ж вам бракує якоїсь частини для повного циклу, ви можете придбати книги ось тут!
                     </div>
