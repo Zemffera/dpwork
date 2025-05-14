@@ -25,3 +25,26 @@ document.addEventListener('DOMContentLoaded', () => {
     booksContainer.appendChild(bookDiv);
   });
 });
+
+
+
+document.addEventListener("DOMContentLoaded", () => {
+    const elements = document.querySelectorAll(".animate-on-scroll");
+
+    const onScroll = () => {
+        elements.forEach((el) => {
+            const rect = el.getBoundingClientRect();
+            // Елемент входить у видиму область
+            if (rect.top < window.innerHeight && rect.bottom > 0) {
+                el.classList.add("visible");
+            } else {
+                // Скидаємо анімацію, коли елемент виходить із видимої області
+                el.classList.remove("visible");
+            }
+        });
+    };
+
+    // Викликаємо подію при прокрутці
+    window.addEventListener("scroll", onScroll);
+    onScroll(); // Перевіряємо видимість елементів одразу після завантаження
+});

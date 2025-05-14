@@ -62,6 +62,53 @@
 
 
 
+
+    <footer class="custom-footer">
+    <!-- Лінія на самому верху футера -->
+    <div class="footer-divider"></div>
+
+    <div class="footer-container">
+        <!-- Колонка 1: Фентезійний Світ -->
+        <div class="footer-column">
+            <h3>Путівник Прифії</h3>
+            <p>Дізнавайтеся про новинки та цікаві історії першими!</p>
+        </div>
+
+        <!-- Колонка 2: Інформація -->
+        <div class="footer-column">
+            <h3>Інформація</h3>
+            <ul>
+                <li><a href="#characters">Персонажі</a></li>
+                <li><a href="#store">Крамниця</a></li>
+                <li><a href="#guide">Посібник</a></li>
+                <li><a href="#community">Спільнота</a></li>
+            </ul>
+        </div>
+
+        <!-- Колонка 3: Контакти -->
+        <div class="footer-column ">
+            <h3>Контакти</h3>
+            <div class="footer-icons">
+                <a href="mailto:zimaanastasia595@gmail.com" target="_blank">
+                    <img src="img/details/gmail-icon.jpg" alt="Gmail Icon">
+                </a>
+                <a href="https://www.instagram.com/anastasiievnaa" target="_blank">
+                    <img src="img/details/inst-icon.jpg" alt="Instagram Icon">
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Нижня частина футера -->
+    <div class="footer-bottom">
+        <p>&copy; 2025 Путівник Прифії. Всі права захищені.</p>
+        <div class="footer-links">
+            <a href="terms.php">Умови користування</a>
+            <a href="privacy.php">Політика конфіденційності</a>
+        </div>
+    </div>
+</footer>
+
         </div>
     </div>
 

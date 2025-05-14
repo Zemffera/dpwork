@@ -14,6 +14,21 @@
     font-weight: 900;
 }
 
+/*animated on scroll*/
+/* Початковий стан (до активації) */
+.animate-on-scroll {
+    opacity: 0; /* Елементи спершу невидимі */
+    transform: translateY(50px); /* Зміщення вниз */
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+/* Кінцевий стан (після активації) */
+.animate-on-scroll.visible {
+    opacity: 1; /* З'являються */
+    transform: translateY(0); /* Стають на місце */
+}
+/**/
+
 body {
     margin: 0;
     padding: 0;
@@ -129,9 +144,8 @@ section:nth-of-type(even) {
 .book {
     width: 200px;
     margin: 10px;
-    transition: transform 0.2s;
-    transform-origin: left;  /* Зміна точки трансформації */
-    transform: preserve-3d;
+    transition: transform 0.5s ease;
+    transform-origin: left center;  /* Зміна точки трансформації */
     perspective: 2000px;
     position: relative;
     z-index: 2;
@@ -144,8 +158,7 @@ section:nth-of-type(even) {
 }
 
 .book:hover {
-    transition: all 0.5s;
-    transform: rotatey(-80deg);
+    transform: rotatey(-60deg);
     /* Додаткові ефекти для кращої візуалізації */
     box-shadow: -10px 5px 15px rgba(0, 0, 0, 0.8);
     cursor: pointer;
@@ -166,6 +179,7 @@ section:nth-of-type(even) {
 .full-width-image {
     width: 100%;
     height: auto; /* Зберігає пропорції */
+    margin: 100px 0;
 }
 
 .vignette-overlay {
@@ -181,7 +195,7 @@ section:nth-of-type(even) {
 
 .text {
     position: absolute; /* Абсолютне позиціонування для накладання на зображення */
-    top: 50%; /* Вирівнювання по вертикалі */
+    top: 55%; /* Вирівнювання по вертикалі */
     left: 50%; /* Вирівнювання по горизонталі */
     transform: translate(-50%, -50%); /* Центрування тексту */
     font-size: 1.5rem; /* Збільшений розмір тексту */
@@ -428,13 +442,115 @@ section:nth-of-type(even) {
 }
 
 /* Footer */
-footer {
-    background: #000; /* Чорний фон */
+/* Загальний стиль футера */
+.custom-footer {
+    background-color: black;
     color: white;
-    text-align: center;
-    padding: 20px 0; /* Відстань зверху і знизу */
-    font-size: 1.2rem;}
+    font-family: Arial, sans-serif;
+    padding: 120px 40px 20px;
+    text-align: left;
+}
 
-footer p {
+/* Лінія зверху футера */
+.footer-divider {
+    border-top: 1px solid #444;
+    margin-bottom: 20px;
+}
+
+/* Контейнер футера */
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-bottom: 20px;
+}
+
+/* Колонки футера */
+.footer-column {
+    flex: 1;
+    min-width: 200px;
+    margin-right: 20px;
+}
+
+.footer-column p{
+    font-size: 1rem;
+    line-height: 1.8;
+    color: #f4f6f7;
+}
+
+.footer-column h3 {
+    font-size: 16px;
+    color: #a6acaf;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+.footer-column ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-column ul li {
+    margin-bottom: 8px;
+}
+
+.footer-column ul li a {
+    text-decoration: none;
+    color: #7b7d7d;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+.footer-column ul li a:hover {
+    color: #f1c40f;
+}
+
+/* Стиль іконок у контактах */
+.footer-icons {
+    display: flex;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.footer-icons a img {
+    width: 24px;
+    height: 24px;
+    transition: transform 0.3s;
+}
+
+.footer-icons a img:hover {
+    transform: scale(1.2);
+}
+
+/* Нижня частина футера */
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+    font-size: 12px;
+    border-top: 1px solid #444;
+    padding-top: 10px;
+}
+
+.footer-bottom p {
     margin: 0;
+    color: #aaa;
+}
+
+.footer-links {
+    display: flex;
+    gap: 15px;
+}
+
+.footer-links a {
+    color: #aaa;
+    text-decoration: none;
+    font-size: 12px;
+    transition: color 0.3s;
+}
+
+.footer-links a:hover {
+    color: #f1c40f;
 }
