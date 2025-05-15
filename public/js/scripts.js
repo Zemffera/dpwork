@@ -48,3 +48,24 @@ document.addEventListener("DOMContentLoaded", () => {
     window.addEventListener("scroll", onScroll);
     onScroll(); // Перевіряємо видимість елементів одразу після завантаження
 });
+
+
+
+// Функція для перевірки, чи елемент у вікні перегляду
+function isElementInViewport(el) {
+    const rect = el.getBoundingClientRect();
+    return rect.top >= 0 && rect.bottom <= (window.innerHeight || document.documentElement.clientHeight);
+}
+
+// Обробник скролу
+document.addEventListener("scroll", function () {
+    const elements = document.querySelectorAll(".animate-on-scroll-right");
+
+    elements.forEach((element) => {
+        if (isElementInViewport(element)) {
+            element.classList.add("visible"); // Додаємо клас видимості
+        } else {
+            element.classList.remove("visible"); // Прибираємо клас, якщо елемент не у вікні перегляду
+        }
+    });
+});

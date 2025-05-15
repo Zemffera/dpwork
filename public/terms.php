@@ -54,7 +54,7 @@
             <h3>Інформація</h3>
             <ul>
                 <li><a href="#characters">Персонажі</a></li>
-                <li><a href="#store">Крамниця</a></li>
+                <li><a href="bookstore.php"Крамниця</a></li>
                 <li><a href="#guide">Посібник</a></li>
                 <li><a href="#community">Спільнота</a></li>
             </ul>

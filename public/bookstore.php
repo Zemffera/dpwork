@@ -11,6 +11,10 @@
 </head>
 
 <body>
+
+   <div class="wrapper">
+        <div class="content">
+
     <header class="transparent-nav">
         <nav>
             <ul class="navigation">
@@ -204,7 +208,7 @@
             <h3>Інформація</h3>
             <ul>
                 <li><a href="#characters">Персонажі</a></li>
-                <li><a href="#store">Крамниця</a></li>
+                <li><a href="bookstore.php">Крамниця</a></li>
                 <li><a href="#guide">Посібник</a></li>
                 <li><a href="#community">Спільнота</a></li>
             </ul>
@@ -233,6 +237,10 @@
         </div>
     </div>
 </footer>
+
+    </div>
+</div>
+
 </body>
 
 </html>

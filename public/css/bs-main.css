@@ -158,7 +158,7 @@ section:nth-of-type(even) {
 }
 
 .book:hover {
-    transform: rotatey(-60deg);
+    transform: rotatey(-30deg);
     /* Додаткові ефекти для кращої візуалізації */
     box-shadow: -10px 5px 15px rgba(0, 0, 0, 0.8);
     cursor: pointer;
@@ -382,9 +382,7 @@ section:nth-of-type(even) {
 .button:hover .button__vertical {
     transform: scaleY(0);
 }
-/* жду шо придумає аі*/
 
-/**/
 /* Author Section */
 .author {
     background: #000; /* Чорний фон */
@@ -553,4 +551,169 @@ section:nth-of-type(even) {
 
 .footer-links a:hover {
     color: #f1c40f;
+}
+
+/* запозичений код з index.php */
+.content {
+    will-change: transform;
+}
+.content-wrapper {
+  display: flex;
+  justify-content: center; /* Центруємо карту всередині контейнера */
+  align-items: center; /* Вирівнюємо по вертикалі */
+}
+
+
+
+/* Адаптивні стилі */
+@media (max-width: 1200px) {
+    .layers__title {
+        font-size: calc(var(--index) * 2.5);
+    }
+}
+
+@media (max-width: 992px) {
+    .author {
+        flex-direction: column;
+        padding: 40px 20px;
+    }
+
+    .author-description {
+        max-width: 100%;
+        padding-left: 0;
+        margin-bottom: 30px;
+    }
+
+    .author-portrait {
+        width: 300px;
+    }
+
+    .line-wrapper {
+        width: 320px;
+    }
+}
+
+@media (max-width: 768px) {
+    .navigation {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .navigation li {
+        margin: 0 8px;
+    }
+
+    .navigation li a {
+        font-size: 14px;
+    }
+
+    .layers__title {
+        font-size: 2rem;
+        line-height: 1.2;
+    }
+
+    .hero-image .overlay-text {
+        top: 50%;
+    }
+
+    .text {
+        font-size: 1.2rem;
+        padding: 0 15px;
+    }
+
+    .slider-container {
+        margin: 30px auto;
+    }
+
+    .slide {
+        min-width: 250px;
+    }
+
+    .book {
+        width: 180px;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .footer-column {
+        margin-right: 0;
+        text-align: center;
+    }
+
+    .footer-icons {
+        justify-content: center;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+}
+
+@media (max-width: 576px) {
+    .navigation {
+        display: none; /* Можна замінити на бургер-меню */
+    }
+
+    .layers__title {
+        font-size: 1.8rem;
+    }
+
+    .text {
+        font-size: 1rem;
+        top: 50%;
+    }
+
+    .slider-track {
+        animation-duration: 25s;
+    }
+
+    .slide {
+        min-width: 200px;
+        margin: 0 5px;
+    }
+
+    .book {
+        width: 150px;
+    }
+
+    .author-portrait {
+        width: 250px;
+    }
+
+    .line-wrapper {
+        width: 270px;
+    }
+
+    .button {
+        padding: 0.8em 1.5em;
+        font-size: 14px;
+    }
+}
+
+/* Горизонтальна прокрутка для мобільних пристроїв */
+@media (max-width: 480px) {
+    .slider-container {
+        overflow-x: auto;
+        padding-bottom: 10px;
+    }
+
+    .slider-track {
+        animation: none;
+        width: max-content;
+    }
+
+    .slide {
+        min-width: 180px;
+    }
+}
+
+/* Запобігання виходу за межі екрана */
+img, .book, .slide {
+    max-width: 100%;
+    height: auto;
 }
